@@ -8,6 +8,12 @@
   font-family: "Montserrat", sans-serif;
 }
 
+.buttonex {
+  text-decoration: none;
+  background: none;
+  width: 1.65rem;
+}
+
 h1 {
   white-space: nowrap;
 }
@@ -176,8 +182,7 @@ header img {
   width: 14rem;
 }
 /*fim da estilização das páginas*/
-a,
-button {
+a{
   text-decoration: none;
 }
 
